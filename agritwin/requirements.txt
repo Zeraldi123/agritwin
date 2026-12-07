@@ -1,0 +1,7 @@
+streamlit>=1.50
+plotly
+pandas
+numpy
+scikit-learn==1.9.1   # SAMAKAN dengan versi saat membuat agritwin_best.joblib
+joblib
+paho-mqtt>=2.0

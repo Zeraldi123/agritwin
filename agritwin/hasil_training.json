@@ -1,0 +1,34 @@
+{
+  "best_model": "GradientBoosting",
+  "n_synthetic": 3000,
+  "n_real_cycles": 0,
+  "cv": [
+    {
+      "model": "Ridge",
+      "cv_r2": 0.9816494942092275,
+      "cv_mae_g": 17.388034113572207,
+      "cv_rmse_g": 21.8780046875524
+    },
+    {
+      "model": "RandomForest",
+      "cv_r2": 0.9787275529990357,
+      "cv_mae_g": 17.96779956677603,
+      "cv_rmse_g": 23.549550535317742
+    },
+    {
+      "model": "GradientBoosting",
+      "cv_r2": 0.9860173318369805,
+      "cv_mae_g": 14.79640540580741,
+      "cv_rmse_g": 19.081315359622316
+    }
+  ],
+  "test": {
+    "r2": 0.9856548557132598,
+    "mae_g": 14.738441572572604,
+    "rmse_g": 18.839974001669013
+  },
+  "sklearn": "1.9.1",
+  "date": "2026-11-29",
+  "seed": 42,
+  "catatan": "Metrik dihitung pada data SINTETIS (label dari aturan asumsi), bukan data lapangan."
+}
